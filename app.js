@@ -13,6 +13,7 @@ const cookieParser = require("cookie-parser");
 require("dotenv").config();
 
 
+
 const getGeminiAPIResponse = require("./gemini");
 
 // Models
@@ -188,6 +189,6 @@ app.use((req, res) => {
 });
 
 // ------------------ Start Server ------------------
-// app.listen(3000, () => {
-//   console.log(" Server running on http://localhost:3000");
-// });
+app.listen(3000, () => {
+  console.log(" Server running on http://localhost:3000");
+});

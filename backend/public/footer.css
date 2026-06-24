@@ -71,7 +71,7 @@
   color: #666;
 }
 
-/* Responsive layout */
+/* Responsive layout
 @media (max-width: 768px) {
   .footer h6 {
     font-size: 13px;
@@ -82,12 +82,12 @@
   .footer .bi {
     font-size: 18px;
   }
-}
+} */
 
 /* ==========================
    Ensure footer sticks at bottom
    ========================== */
-html, body {
+/* html, body {
   height: 100%;
   margin: 0;
   display: flex;
@@ -100,4 +100,5 @@ body {
 
 .footer {
   margin-top: auto;
-}
+} */
+
